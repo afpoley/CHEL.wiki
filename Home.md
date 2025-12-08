@@ -1,8 +1,12 @@
 CLAD Hex Environmental Linkage (CHEL) Dataset
 1. Introduction
+
+
 The CLAD Hex Environmental Linkage (CHEL) dataset is a geospatial resource created to enable robust linkage between environmental exposures and individual health data across the continental United States. Built on a scalable hexagonal grid architecture, CHEL addresses critical spatial data challenges by replacing traditional political boundaries with geometrically uniform units, thereby improving reproducibility and analytical consistency in environmental health research.
 CHEL was developed by the Center for Linkage and Acquisition of Data (CLAD) as part of its mission to expand the environmental data available to the All of Us Research Program. The dataset integrates multiple data sources, harmonized through a consistent spatial framework and aggregation protocol.
 2. Purpose and Use Cases
+
+
 CHEL serves three primary purposes:
 Integration: Provide a linkage-ready dataset aligning environmental exposures with health outcomes across spatial and temporal scales.
 Harmonization: Standardize data inputs and transformations to allow consistent comparison across geographies.
@@ -11,17 +15,23 @@ Key use cases include:
 Studying spatial disparities in environmental burden.
 Linking exposure surfaces to electronic health records.
 Modeling cumulative impacts using aggregated indicators.
+
+
 3. Spatial Framework and Grid Selection
 CHEL adopts the Uber H3 hierarchical hexagonal grid system, selecting resolution 3 (Hex3) as the primary spatial unit. Each hexagon has an edge length of approximately 59.8 km and an area of about 12,000 km². H3 was chosen over ZIP codes or census tracts for several reasons:
 Equidistance: Each hex has six equally spaced neighbors.
 Contiguity: Unlike ZIP codes, H3 grids are fully contiguous and globally scalable.
 Topological Integrity: Hexes avoid corner-adjacency issues common in square grids.
 Aesthetics and Interpretation: Hex grids are visually intuitive, approximating circular diffusion processes.
+
+
 4. Addressing the Modifiable Areal Unit Problem (MAUP)
 MAUP refers to the statistical bias introduced by arbitrary spatial aggregation. CHEL mitigates both components:
 Scale Effect: CHEL supports multi-resolution hex levels, enabling scale sensitivity analyses.
 Zoning Effect: Uniform H3 tessellation reduces variation due to boundary alignment.
 By decoupling data from administrative units, CHEL enhances the stability and reproducibility of spatial analyses.
+
+
 5. CHEL Aggregation Methodology
 CHEL supports multiple aggregation methods to allow flexibility in spatial summarization:
 Area Weighted Population Counts
@@ -37,6 +47,8 @@ Calculate overlap area for each intersecting tract.
 Derive weights based on area or population.
 Apply aggregation formula to derive hex-level value.
 This process enables reproducible transformation of tract-based data into hex format.
+
+
 6. Indicator Framework
 CHEL's indicator structure mirrors best practices in cumulative impact assessment, categorizing indicators into three modules:
 Environmental Burden: Ozone, PM2.5, diesel particulate matter, hazardous sites, recreational access, etc.
