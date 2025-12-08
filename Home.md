@@ -169,6 +169,7 @@ Planned enhancements include:
 ---
 
 # **13. References**
+- Centers for Disease Control and Prevention and Agency for Toxic Substances Disease Registry. 2024 Environmental Justice Index. https://atsdr.cdc.gov/place-health/php/eji/eji-technical-documentation.html
 - Hansen, K. A. (2022). *Toward Precise Statistical Inference in Spatial Environmental Epidemiology*.  
 - Birch, C. P. D., et al. (2007). *Rectangular and hexagonal grids in ecology*.  
 - Sahr, K. (2011). *Hexagonal DGGS for geospatial computing*.  
